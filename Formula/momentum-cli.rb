@@ -15,9 +15,9 @@ class MomentumCli < Formula
   desc "Authenticate and bulk-upload field data to your Momentum workspace"
   homepage "https://momentumbots.io"
   # release.sh replaces the two PLACEHOLDER lines with the PyPI sdist URL + sha256.
-  url "https://files.pythonhosted.org/packages/f7/ce/1601368327b9c7786dec37b52d9b410fda1e21277a17ea1a8f4fcf2dd8a8/ydderd_momentum_cli-0.20.0.tar.gz"
-  version "0.20.0"
-  sha256 "662355405cbbcc8b67ae215bcbd9755578c0cad4f6353767d6d60bc03b798dd6"
+  url "https://files.pythonhosted.org/packages/1e/90/cc0c2583291f0c01f308e7f91015fcf2e6db8873f32bd3c55c35c956cd2b/ydderd_momentum_cli-0.21.0.tar.gz"
+  version "0.21.0"
+  sha256 "ab3b0c9f70877d8ccf5c29842ca469fb50fdae389f312d9ffc4cfe4039baba25"
   license "Apache-2.0"
 
   depends_on "python@3.12"
